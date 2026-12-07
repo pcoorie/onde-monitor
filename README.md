@@ -54,7 +54,7 @@ chmod +x run_onde_monitor.applescript
 ```bash
 CLICKSEND_USERNAME=your-email@example.com
 CLICKSEND_API_KEY=your-api-key-here
-SMS_RECIPIENTS=+61490140489,+61490140490
+SMS_RECIPIENTS=+1234567890,+1234567891
 ```
 
 ## Usage
